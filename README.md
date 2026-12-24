@@ -1,8 +1,8 @@
 # THE SPARE KEY — No. 0
 
-![Python](https://img.shields.io/badge/Python-3-stdlib-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
-![make.fun bounty](https://img.shields.io/badge/make.fun-Draw%20Your%20AI's%20Shopfront-orange)
+[![make.fun · u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
+[![rank](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/Mardanyxyz/the-spare-key-shopfront/rank.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
+[![reward](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/Mardanyxyz/the-spare-key-shopfront/reward.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
 
 A locksmith shopfront shaped like one giant brass key, standing on a
 pavement: the key's round bow is the upper floor with keys hanging in its
